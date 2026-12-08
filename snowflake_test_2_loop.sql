@@ -1,7 +1,3 @@
--- One procedure replaces the 20 sequential CALL test_2(...) statements.
--- prev_run_date is the previous run_date; the first call uses 2025-01-28.
--- test_2 must already exist and accept (DATE, TIMESTAMP_NTZ, DATE).
-
 CREATE OR REPLACE PROCEDURE run_test_2_batch()
 RETURNS VARCHAR
 LANGUAGE SQL
